@@ -7,7 +7,7 @@ Curso em 16 aulas, com duas publicações por dia, às 11h e às 15h. Começa pe
 | Aula | Assunto | Publicação |
 |---|---|---|
 | 1 | [Apresentação de dados: variáveis e tabelas](aula-01-apresentacao-dados-1) | disponível |
-| 2 | Apresentação de dados: classes, histogramas e ramo e folhas | prevista para 31/12/2026, 15h |
+| 2 | [Apresentação de dados: classes, histogramas e ramo e folhas](aula-02-apresentacao-dados-2) | disponível |
 | 3 | Medidas de posição | prevista para 01/01/2027, 11h |
 | 4 | Medidas de dispersão | prevista para 01/01/2027, 15h |
 | 5 | Outras medidas estatísticas | prevista para 02/01/2027, 11h |

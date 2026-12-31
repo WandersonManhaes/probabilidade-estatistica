@@ -258,4 +258,4 @@ $`\frac27\to28{,}6\%`$ e $`\frac37\to42{,}9\%`$. $`28{,}6+28{,}6+42{,}9=100{,}1`
 
 [`aula01.py`](aula01.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Início](../README.md)
+[Início](../README.md) | [Aula 2](../aula-02-apresentacao-dados-2)
