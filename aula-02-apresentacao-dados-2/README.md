@@ -281,4 +281,4 @@ $`\frac{200-160}{160}=25\%`$ e $`\frac{160-200}{200}=-20\%`$. As porcentagens s�
 
 [`aula02.py`](aula02.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 1](../aula-01-apresentacao-dados-1) | [Início](../README.md)
+[Aula 1](../aula-01-apresentacao-dados-1) | [Início](../README.md) | [Aula 3](../aula-03-medidas-posicao)
