@@ -321,4 +321,4 @@ Pelo Teorema 2, na mediana, o km 2: $`2+1+0+1+12=16`$ km. Na média, o km 4, a s
 
 [`aula03.py`](aula03.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 2](../aula-02-apresentacao-dados-2) | [Início](../README.md)
+[Aula 2](../aula-02-apresentacao-dados-2) | [Início](../README.md) | [Aula 4](../aula-04-medidas-dispersao)
